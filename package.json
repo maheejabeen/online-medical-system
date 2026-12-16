@@ -1,0 +1,21 @@
+{
+  "name": "online-medical-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Online Medical System — Frontend Development academic project (React + Vite frontend, Node.js + Express backend). Demonstration data only.",
+  "type": "module",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "dev": "node scripts/dev.js",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "seed": "npm run seed --prefix backend",
+    "test": "npm test --prefix backend && npm test --prefix frontend",
+    "build": "npm run build --prefix frontend",
+    "lint": "npm run lint --prefix frontend"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}

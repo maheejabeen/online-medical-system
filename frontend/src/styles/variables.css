@@ -1,0 +1,133 @@
+/* =========================================================
+   DESIGN TOKENS — colors, type, spacing, radius, shadows
+   Main palette (required):
+   #F3E9DD primary background · #E6D5C1 secondary background
+   #A67C52 primary accent     · #6B4E3D dark accent / text
+   ========================================================= */
+:root {
+  /* Brand palette */
+  --color-bg: #F3E9DD;
+  --color-bg-alt: #E6D5C1;
+  --color-accent: #A67C52;
+  --color-accent-dark: #6B4E3D;
+
+  /* Derived warm tones */
+  --color-surface: #FFFDF9;          /* warm ivory cards */
+  --color-surface-muted: #FAF4EC;
+  --color-accent-hover: #8F6843;
+  --color-accent-soft: #EFE1D0;
+  --color-border: #E2D2BF;
+  --color-border-strong: #CDB79F;
+
+  /* Text */
+  --color-text: #3E2E24;
+  --color-text-heading: #6B4E3D;
+  --color-text-muted: #7C6656;
+  --color-text-on-accent: #FFFDF9;
+
+  /* Status (used sparingly, always with icon + label) */
+  --color-success: #4E7A52;
+  --color-success-bg: #E3EEDD;
+  --color-sage: #7D9B76;
+  --color-warning: #8A6A12;
+  --color-warning-bg: #F6EBC8;
+  --color-danger: #A8443B;
+  --color-danger-bg: #F6DEDA;
+  --color-info: #5C6E8A;
+  --color-info-bg: #E2E8F0;
+
+  /* Chart palette (validated for contrast; used with legends/labels) */
+  --chart-1: #A0612A;
+  --chart-2: #4A6FC0;
+  --chart-3: #2E8A64;
+  --chart-4: #B04E86;
+  --chart-grid: #EADCCB;
+
+  /* Typography */
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: var(--font-sans);
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-md: 1.125rem;
+  --fs-lg: 1.25rem;
+  --fs-xl: clamp(1.4rem, 1.2rem + 0.8vw, 1.75rem);
+  --fs-2xl: clamp(1.75rem, 1.4rem + 1.4vw, 2.25rem);
+  --fs-hero: clamp(1.9rem, 1.4rem + 2vw, 2.75rem);
+  --lh-tight: 1.2;
+  --lh-base: 1.6;
+
+  /* Spacing scale (4px base) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+
+  /* Radius scale */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 999px;
+
+  /* Shadows (soft, warm) */
+  --shadow-xs: 0 1px 2px rgba(107, 78, 61, 0.06);
+  --shadow-sm: 0 1px 3px rgba(107, 78, 61, 0.06);
+  --shadow-md: 0 4px 14px rgba(107, 78, 61, 0.08);
+  --shadow-lg: 0 18px 48px rgba(107, 78, 61, 0.16);
+  --focus-ring: 0 0 0 3px rgba(166, 124, 82, 0.35);
+
+  /* Layout */
+  --container: 1200px;
+  --sidebar-width: 260px;
+  --topbar-height: 64px;
+  --navbar-height: 72px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --duration: 180ms;
+
+  /* Font scale set by user preference */
+  --font-scale: 1;
+}
+
+/* Warm dark theme — selected values, not an automatic invert */
+[data-theme='dark'] {
+  --color-bg: #1E1814;
+  --color-bg-alt: #2A211C;
+  --color-accent: #C79A6C;
+  --color-accent-dark: #E6D5C1;
+  --color-surface: #2A211C;
+  --color-surface-muted: #241D18;
+  --color-accent-hover: #D8AE82;
+  --color-accent-soft: #3A2D24;
+  --color-border: #3F322A;
+  --color-border-strong: #57463A;
+  --color-text: #EFE4D7;
+  --color-text-heading: #F3E9DD;
+  --color-text-muted: #B8A593;
+  --color-text-on-accent: #1E1814;
+  --color-success: #8FC08F;
+  --color-success-bg: #24331F;
+  --color-warning: #E4C46A;
+  --color-warning-bg: #3A3014;
+  --color-danger: #EE8F84;
+  --color-danger-bg: #3E201C;
+  --color-info: #A9BBDA;
+  --color-info-bg: #232B38;
+  --chart-1: #D08A4E;
+  --chart-2: #7E9BE0;
+  --chart-3: #4FB287;
+  --chart-4: #C96B9E;
+  --chart-grid: #3A2E26;
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 18px 48px rgba(0, 0, 0, 0.45);
+}
